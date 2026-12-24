@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0A0A0A,55:262626,100:525252&height=260&section=header&text=PADUKA%20KYUU&fontSize=58&fontColor=FAFAFA&fontAlignY=40&desc=Developer%20%7C%20Builder%20%7C%20Problem%20Solver&descSize=16&descColor=A3A3A3&descAlignY=62&animation=twinkling" width="100%" alt="Paduka Kyuu"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:171717,100:404040&height=230&section=header&text=PADUKA%20KYUU&fontSize=56&fontColor=FAFAFA&fontAlignY=36&desc=Developer%20%7C%20Builder%20%7C%20Problem%20Solver&descSize=16&descColor=A3A3A3&descAlignY=56&animation=fadeIn" width="100%" alt="KyuXlent"/>
 
 <a href="https://github.com/kyuuXzry">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2600&pause=800&color=A3A3A3&center=true&vCenter=true&width=700&height=45&lines=Web+Scraping+%26+Data+Extraction;REST+API+Development;UI%2FUX+%26+Full-Stack+Development;WhatsApp+%26+Telegram+Bot+Automation;Build+something+useful.+Make+it+better." alt="Typing SVG"/>
@@ -125,11 +125,7 @@ Developing automation tools and WhatsApp/Telegram integrations to simplify repet
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=FFFFFF" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=FFFFFF" alt="CSS3"/>
+<img src="https://skillicons.dev/icons?theme=dark&perline=8&i=js,nodejs,py,html,css" alt="JavaScript, Node.js, Python, HTML, CSS"/>
 
 <br/><br/><br/>
 
@@ -137,12 +133,8 @@ Developing automation tools and WhatsApp/Telegram integrations to simplify repet
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Puppeteer-40B5A4?style=for-the-badge&logo=puppeteer&logoColor=FFFFFF" alt="Puppeteer"/>
-<img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=FFFFFF" alt="Axios"/>
-<img src="https://img.shields.io/badge/JSON-404040?style=for-the-badge&logo=json&logoColor=FFFFFF" alt="JSON"/>
-<img src="https://img.shields.io/badge/REST_API-404040?style=for-the-badge&logo=fastapi&logoColor=FFFFFF" alt="REST API"/>
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=FFFFFF" alt="Playwright"/>
-<img src="https://img.shields.io/badge/Cheerio-E88C1F?style=for-the-badge&logoColor=FFFFFF" alt="Cheerio"/>
+<img src="https://api.iconify.design/logos/puppeteer.svg" width="48" height="48" alt="Puppeteer"/>&nbsp;<img src="https://api.iconify.design/logos/playwright.svg" width="48" height="48" alt="Playwright"/>&nbsp;<img src="https://api.iconify.design/logos/axios.svg" width="48" height="48" alt="Axios"/>
+<br/><sub>+ Cheerio · JSON · REST API</sub>
 
 <br/><br/><br/>
 
@@ -150,9 +142,7 @@ Developing automation tools and WhatsApp/Telegram integrations to simplify repet
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=FFFFFF" alt="WhatsApp"/>
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=FFFFFF" alt="Telegram"/>
-<img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=gnubash&logoColor=FFFFFF" alt="Termux"/>
+<img src="https://api.iconify.design/logos/whatsapp-icon.svg" width="48" height="48" alt="WhatsApp"/> &nbsp;<img src="https://api.iconify.design/logos/telegram.svg" width="48" height="48" alt="Telegram"/> <img src="https://skillicons.dev/icons?theme=dark&perline=8&i=bash" alt="Termux / Bash"/>
 
 <br/><br/><br/>
 
@@ -160,10 +150,7 @@ Developing automation tools and WhatsApp/Telegram integrations to simplify repet
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=FFFFFF" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=FFFFFF" alt="Cloudflare"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel"/>
+<img src="https://skillicons.dev/icons?theme=dark&perline=8&i=git,github,cloudflare,vercel" alt="Git, GitHub, Cloudflare, Vercel"/>
 
 <br/><br/><br/>
 
@@ -171,21 +158,11 @@ Developing automation tools and WhatsApp/Telegram integrations to simplify repet
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=FFFFFF" alt="Go"/>
-<img src="https://img.shields.io/badge/Rust-404040?style=for-the-badge&logo=rust&logoColor=FFFFFF" alt="Rust"/>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=FFFFFF" alt="Kotlin"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=FFFFFF" alt="PHP"/>
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=FFFFFF" alt="Laravel"/>
-<img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=FFFFFF" alt="Ruby"/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=000000" alt="C"/>
-<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=FFFFFF" alt="Swift"/>
-<img src="https://img.shields.io/badge/Solidity-404040?style=for-the-badge&logo=solidity&logoColor=FFFFFF" alt="Solidity"/>
+<img src="https://skillicons.dev/icons?theme=dark&perline=8&i=ts,go,rust,kotlin,php,laravel,ruby,c,swift,solidity" alt="TypeScript, Go, Rust, Kotlin, PHP, Laravel, Ruby, C, Swift, Solidity"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Artificial_Intelligence-Learning-A78BFA?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="Learning: artificial intelligence"/>
-<img src="https://img.shields.io/badge/Backend-Development-3B82F6?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF" alt="Learning: backend development"/>
+<sub>Also learning: Artificial Intelligence · Backend Development</sub>
 
 <br/><br/>
 
