@@ -9,18 +9,18 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20BUILD-404040?style=for-the-badge&labelColor=0A0A0A"/>
-<img src="https://img.shields.io/badge/BASED%20IN-BANTEN%2C%20ID-525252?style=for-the-badge&labelColor=0A0A0A"/>
-<img src="https://img.shields.io/badge/LEARNING-AI%20%2B%20BACKEND-525252?style=for-the-badge&labelColor=0A0A0A"/>
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20BUILD-404040?style=for-the-badge&labelColor=0A0A0A" alt="Status: open to build"/>
+<img src="https://img.shields.io/badge/BASED%20IN-BANTEN%2C%20ID-525252?style=for-the-badge&labelColor=0A0A0A" alt="Based in Banten, Indonesia"/>
+<img src="https://img.shields.io/badge/LEARNING-AI%20%2B%20BACKEND-525252?style=for-the-badge&labelColor=0A0A0A" alt="Learning: AI and backend"/>
 
 <br/><br/>
 
 <a href="https://github.com/kyuuXzry">
-<img src="https://img.shields.io/badge/GITHUB-kyuuXzry-404040?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A"/>
+<img src="https://img.shields.io/badge/GITHUB-kyuuXzry-404040?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A" alt="GitHub: kyuuXzry"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=kyuuXzry&style=for-the-badge&color=404040&labelColor=0A0A0A&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=kyuuXzry&style=for-the-badge&color=404040&labelColor=0A0A0A&label=PROFILE+VIEWS" alt="Profile views"/>
 <a href="https://github.com/kyuuXzry?tab=followers">
-<img src="https://img.shields.io/github/followers/kyuuXzry?style=for-the-badge&color=404040&labelColor=0A0A0A&label=FOLLOWERS&logo=github"/>
+<img src="https://img.shields.io/github/followers/kyuuXzry?style=for-the-badge&color=404040&labelColor=0A0A0A&label=FOLLOWERS&logo=github" alt="Followers"/>
 </a>
 
 <br/><br/>
@@ -33,7 +33,7 @@
 
 <div align="center">
 
-<h2>⌘ About Me</h2>
+<h2><img src="https://api.iconify.design/lucide/user.svg?color=%23a3a3a3" width="22" height="22" alt="" align="absmiddle"/> About Me</h2>
 
 </div>
 
@@ -64,7 +64,7 @@ const kyuu = {
 
 <div align="center">
 
-<h2>◈ What I Do</h2>
+<h2><img src="https://api.iconify.design/lucide/code-xml.svg?color=%23a3a3a3" width="22" height="22" alt="" align="absmiddle"/> What I Do</h2>
 
 </div>
 
@@ -117,7 +117,7 @@ Developing automation tools and WhatsApp/Telegram integrations to simplify repet
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:525252,100:0A0A0A&height=2" width="100%" alt="Divider"/>
 
-<h2>⚙ Tech Stack</h2>
+<h2><img src="https://api.iconify.design/lucide/settings.svg?color=%23a3a3a3" width="22" height="22" alt="" align="absmiddle"/> Tech Stack</h2>
 
 <br/>
 
@@ -125,11 +125,11 @@ Developing automation tools and WhatsApp/Telegram integrations to simplify repet
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000"/>
-<img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=FFFFFF" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=FFFFFF" alt="CSS3"/>
 
 <br/><br/><br/>
 
@@ -137,12 +137,12 @@ Developing automation tools and WhatsApp/Telegram integrations to simplify repet
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Puppeteer-40B5A4?style=for-the-badge&logo=puppeteer&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/JSON-404040?style=for-the-badge&logo=json&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/REST_API-404040?style=for-the-badge&logo=fastapi&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Cheerio-E88C1F?style=for-the-badge&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Puppeteer-40B5A4?style=for-the-badge&logo=puppeteer&logoColor=FFFFFF" alt="Puppeteer"/>
+<img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=FFFFFF" alt="Axios"/>
+<img src="https://img.shields.io/badge/JSON-404040?style=for-the-badge&logo=json&logoColor=FFFFFF" alt="JSON"/>
+<img src="https://img.shields.io/badge/REST_API-404040?style=for-the-badge&logo=fastapi&logoColor=FFFFFF" alt="REST API"/>
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=FFFFFF" alt="Playwright"/>
+<img src="https://img.shields.io/badge/Cheerio-E88C1F?style=for-the-badge&logoColor=FFFFFF" alt="Cheerio"/>
 
 <br/><br/><br/>
 
@@ -150,9 +150,9 @@ Developing automation tools and WhatsApp/Telegram integrations to simplify repet
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=gnubash&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=FFFFFF" alt="WhatsApp"/>
+<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=FFFFFF" alt="Telegram"/>
+<img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=gnubash&logoColor=FFFFFF" alt="Termux"/>
 
 <br/><br/><br/>
 
@@ -160,10 +160,10 @@ Developing automation tools and WhatsApp/Telegram integrations to simplify repet
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=FFFFFF" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=FFFFFF" alt="Cloudflare"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel"/>
 
 <br/><br/><br/>
 
@@ -171,30 +171,55 @@ Developing automation tools and WhatsApp/Telegram integrations to simplify repet
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Rust-404040?style=for-the-badge&logo=rust&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=000000"/>
-<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Solidity-404040?style=for-the-badge&logo=solidity&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=FFFFFF" alt="Go"/>
+<img src="https://img.shields.io/badge/Rust-404040?style=for-the-badge&logo=rust&logoColor=FFFFFF" alt="Rust"/>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=FFFFFF" alt="Kotlin"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=FFFFFF" alt="PHP"/>
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=FFFFFF" alt="Laravel"/>
+<img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=FFFFFF" alt="Ruby"/>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=000000" alt="C"/>
+<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=FFFFFF" alt="Swift"/>
+<img src="https://img.shields.io/badge/Solidity-404040?style=for-the-badge&logo=solidity&logoColor=FFFFFF" alt="Solidity"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Artificial_Intelligence-Learning-A78BFA?style=for-the-badge&logo=openai&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Backend-Development-3B82F6?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-Learning-A78BFA?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="Learning: artificial intelligence"/>
+<img src="https://img.shields.io/badge/Backend-Development-3B82F6?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF" alt="Learning: backend development"/>
 
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:525252,100:0A0A0A&height=2" width="100%" alt="Divider"/>
 
-<h2>▣ My Repositories</h2>
+<h2><img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%23a3a3a3" width="22" height="22" alt="" align="absmiddle"/> My Repositories</h2>
 
 <a href="https://github.com/kyuuXzry?tab=repositories">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=A3A3A3&center=true&vCenter=true&width=600&height=35&lines=Explore+my+projects;Scraper%2C+API%2C+Bot%2C+and+more;Building+ideas+into+something+real" alt="Repository Typing"/>
+</a>
+
+<br/><br/>
+
+<sub><b>FEATURED PROJECTS</b></sub>
+
+<br/><br/>
+
+<a href="https://github.com/kyuuXzry/SCRAPE-SAFE-FROM">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=kyuuXzry&repo=SCRAPE-SAFE-FROM&hide_border=true&bg_color=0A0A0A&title_color=FAFAFA&icon_color=A3A3A3&text_color=A3A3A3" alt="SCRAPE-SAFE-FROM: all-in-one downloader"/>
+</a>
+<a href="https://github.com/kyuuXzry/TIKTOK-DOWNLOADER">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=kyuuXzry&repo=TIKTOK-DOWNLOADER&hide_border=true&bg_color=0A0A0A&title_color=FAFAFA&icon_color=A3A3A3&text_color=A3A3A3" alt="TIKTOK-DOWNLOADER: ssstik.io scraper"/>
+</a>
+<a href="https://github.com/kyuuXzry/IG-DOWNLOADER-V2">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=kyuuXzry&repo=IG-DOWNLOADER-V2&hide_border=true&bg_color=0A0A0A&title_color=FAFAFA&icon_color=A3A3A3&text_color=A3A3A3" alt="IG-DOWNLOADER-V2: igexport.com scraper"/>
+</a>
+<a href="https://github.com/kyuuXzry/SPOTIFY-DOWNLOADER">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=kyuuXzry&repo=SPOTIFY-DOWNLOADER&hide_border=true&bg_color=0A0A0A&title_color=FAFAFA&icon_color=A3A3A3&text_color=A3A3A3" alt="SPOTIFY-DOWNLOADER: Spotmate scraper"/>
+</a>
+<a href="https://github.com/kyuuXzry/PINTEREST-DOWNLOADER">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=kyuuXzry&repo=PINTEREST-DOWNLOADER&hide_border=true&bg_color=0A0A0A&title_color=FAFAFA&icon_color=A3A3A3&text_color=A3A3A3" alt="PINTEREST-DOWNLOADER: Pinterest search scraper"/>
+</a>
+<a href="https://github.com/kyuuXzry/QRIS-DINAMIS">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=kyuuXzry&repo=QRIS-DINAMIS&hide_border=true&bg_color=0A0A0A&title_color=FAFAFA&icon_color=A3A3A3&text_color=A3A3A3" alt="QRIS-DINAMIS: static to dynamic QRIS"/>
 </a>
 
 <br/><br/>
@@ -217,7 +242,7 @@ Developing automation tools and WhatsApp/Telegram integrations to simplify repet
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:525252,100:0A0A0A&height=2" width="100%" alt="Divider"/>
 
-<h2>▥ GitHub Analytics</h2>
+<h2><img src="https://api.iconify.design/lucide/chart-column.svg?color=%23a3a3a3" width="22" height="22" alt="" align="absmiddle"/> GitHub Analytics</h2>
 
 <br/>
 
@@ -267,7 +292,7 @@ Developing automation tools and WhatsApp/Telegram integrations to simplify repet
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,50:525252,100:0A0A0A&height=2" width="100%" alt="Divider"/>
 
-<h2>✉ Connect With Me</h2>
+<h2><img src="https://api.iconify.design/lucide/mail.svg?color=%23a3a3a3" width="22" height="22" alt="" align="absmiddle"/> Connect With Me</h2>
 
 <br/>
 
